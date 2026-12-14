@@ -1,0 +1,3 @@
+**PyFront `0.1.0a0` (Alpha)** · [GitHub Repository](https://github.com/pyfront/pyfront) · [Issues](https://github.com/pyfront/pyfront/issues) · [Contributing](Contributing) · [Security Policy](https://github.com/pyfront/pyfront/blob/main/SECURITY.md)
+
+Original PyFront code is licensed under [Apache License 2.0](https://github.com/pyfront/pyfront/blob/main/LICENSE). Bundled/reused third-party runtimes (including Pyodide `314.0.8` under MPL-2.0/PSF-2.0 and optional Three.js `0.187.0` under MIT) are attributed in [THIRD_PARTY_NOTICES.md](https://github.com/pyfront/pyfront/blob/main/THIRD_PARTY_NOTICES.md).
